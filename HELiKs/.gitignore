@@ -1,0 +1,32 @@
+# Build Directory
+build/
+bin/
+
+# Vim c_tags files
+c_*
+
+# Vim c_tags files
+
+# Visual Studio Code
+.vscode/*
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+.vscode/*.code-snippets
+
+# Local History for Visual Studio Code
+.history/
+
+# Built Visual Studio Code Extensions
+*.vsix
+
+# Log files
+logs/*
+mm_log*
+cv_log*
+seal_mm_log*
+seal_cv_log*
+ofhe_mm_log*
+ofhe_cv_log*
+zz_logs/*

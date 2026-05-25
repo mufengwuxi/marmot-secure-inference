@@ -1,0 +1,4 @@
+cell_tag,tbl_path,img_tag,img_path,baseline_label,port
+alpha1.5_m3_bu,/root/marmot_gridA/tbl/alpha1.5_m3_bucketup.tbl,val_1,/root/imagenet_robust/inps/ILSVRC2012_val_00000001.inp,465,30200
+alpha1.5_m3_bu,/root/marmot_gridA/tbl/alpha1.5_m3_bucketup.tbl,val_2,/root/imagenet_robust/inps/ILSVRC2012_val_00000002.inp,672,30210
+alpha1.5_m3_bu,/root/marmot_gridA/tbl/alpha1.5_m3_bucketup.tbl,val_3,/root/imagenet_robust/inps/ILSVRC2012_val_00000003.inp,231,30220

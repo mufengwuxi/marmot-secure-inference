@@ -1,0 +1,81 @@
+# Build outputs
+target/
+build/
+build-*/
+build_*/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.in
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.lib
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Logs and run outputs
+*.log
+*.nohup.log
+nohup.out
+*.pid
+
+# Archives
+*.tar
+*.tar.gz
+*.tar.xz
+*.tgz
+*.zip
+
+# Local experiment outputs
+results/
+results_*/
+logs/
+dumps/
+runs/
+*_smoke/
+rebuild_smoke*/
+alpha_m_sweep_*/
+compare_cheetah_ours_*/
+extra_val1_experiments/
+full_rerun_breakdown*/
+network_compare_*/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Vendored dep build dirs that may reappear after local builds
+deps/*/build/
+deps/hexl/cmake/third-party/*-build/
+deps/hexl/cmake/third-party/*-download/
+deps/hexl/cmake/third-party/*-src/
+
+# libtorch local installs
+libtorch_install*/
+gitdeps/
+seal_deps/
+
+# Rust toolchain tarballs accidentally placed in tree
+manual_rust*/
+
+# Backup / scratch
+*.bak
+*.bridgebak
+*.diagbak
+*.before_*
+*.current_bad
+*.prefix
