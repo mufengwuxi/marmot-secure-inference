@@ -1,0 +1,10 @@
+model,method,online_s,online_MiB
+SqueezeNet,Cheetah,13.557,459.075
+SqueezeNet,Marmot,5.189,165.264
+SqueezeNet,CrypTFlow2,40.565,6385.840
+ResNet-50,Cheetah,51.143,1940.720
+ResNet-50,Marmot,19.147,794.800
+ResNet-50,CrypTFlow2,254.152,32338.400
+DenseNet-121,Cheetah,46.951,2182.500
+DenseNet-121,Marmot,22.946,895.273
+DenseNet-121,CrypTFlow2,243.758,36530.200
